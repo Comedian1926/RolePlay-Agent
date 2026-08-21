@@ -1,3 +1,5 @@
+
+
 # RolePlay-Agent
 
 RolePlay-Agent 是一个灵活的多角色对话框架，支持创建具有个性化特征的AI角色，并实现多角色之间的自然对话交互。
@@ -37,7 +39,7 @@ git clone https://github.com/Comedian1926/RolePlay-Agent.git
 cd RolePlay-Agent
 python -m venv venv
 source venv/bin/activate  # Linux/Mac
-pip install -e ".[dev]"
+pip install -e .
 ```
 
 ## 许可证
